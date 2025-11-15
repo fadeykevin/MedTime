@@ -1,0 +1,254 @@
+/* Toolbar personalizado */
+.custom-toolbar {
+  --background: linear-gradient(135deg, #2BA67D, #1E8461);
+}
+
+.toolbar-info {
+  display: flex;
+  gap: 12px;
+  font-size: 14px;
+  padding-right: 15px;
+}
+
+/* Encabezado de página */
+.page-header {
+  margin-bottom: 20px;
+}
+
+.page-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin: 0;
+  color: #333;
+}
+
+/* Grid de Estadísticas */
+.stats-grid {
+  padding: 0;
+  margin-bottom: 20px;
+}
+
+.stat-card {
+  background: white;
+  border-radius: 16px;
+  padding: 18px 10px;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  height: 100%;
+}
+
+.stat-card.success .stat-icon {
+  color: #22c55e;
+}
+
+.stat-icon {
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.stat-value {
+  font-size: 24px;
+  font-weight: bold;
+  color: #2BA67D;
+  margin-bottom: 5px;
+}
+
+.stat-label {
+  font-size: 12px;
+  color: #666;
+  margin: 0;
+}
+
+/* Card de Medicamento */
+.med-detail-card {
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  border-radius: 16px;
+  margin-bottom: 18px;
+  border-left: 4px solid #2BA67D;
+}
+
+.med-card-content {
+  padding: 0;
+}
+
+.med-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+
+.med-info {
+  flex: 1;
+}
+
+.med-name {
+  font-weight: bold;
+  font-size: 18px;
+  color: #1a5e44;
+  margin: 0 0 6px 0;
+}
+
+.med-dosage {
+  color: #2d7a5f;
+  font-size: 14px;
+  margin: 0;
+}
+
+.badge-active {
+  --background: #d1fae5;
+  --color: #065f46;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 6px 12px;
+  border-radius: 20px;
+}
+
+/* Detalles del medicamento */
+.med-details {
+  background: #f0fdf9;
+  padding: 16px;
+  border-radius: 12px;
+  margin-bottom: 16px;
+}
+
+.detail-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.detail-row:last-child {
+  margin-bottom: 0;
+}
+
+.detail-icon {
+  font-size: 18px;
+  min-width: 24px;
+}
+
+.detail-text {
+  font-size: 14px;
+  color: #1f2937;
+  line-height: 1.5;
+}
+
+/* Sección de Progreso */
+.progress-section {
+  margin-bottom: 16px;
+}
+
+.progress-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.progress-text {
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.progress-percentage {
+  font-size: 16px;
+  font-weight: bold;
+  color: #2BA67D;
+}
+
+.custom-progress {
+  --progress-background: linear-gradient(90deg, #2BA67D, #22c55e);
+  --background: #e5e7eb;
+  height: 10px;
+  border-radius: 10px;
+  margin-bottom: 8px;
+}
+
+.progress-info {
+  font-size: 12px;
+  color: #6b7280;
+  margin: 0;
+  text-align: center;
+}
+
+/* Botón de editar */
+.btn-edit {
+  --background: transparent;
+  --color: #2BA67D;
+  --border-color: #2BA67D;
+  --border-width: 2px;
+  font-weight: bold;
+  font-size: 14px;
+  height: 44px;
+  margin-top: 8px;
+}
+
+.btn-edit:hover {
+  --background: #f0fdf9;
+}
+
+/* Card de Información */
+.info-card {
+  background: linear-gradient(135deg, #fef3c7, #fef9e7);
+  border-left: 4px solid #f59e0b;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  margin-bottom: 20px;
+  border-radius: 16px;
+}
+
+.info-title {
+  margin: 0 0 15px 0;
+  color: #92400e;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.info-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.info-item {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  font-size: 14px;
+  color: #78350f;
+  line-height: 1.6;
+}
+
+.info-bullet {
+  color: #f59e0b;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+/* Botón Flotante */
+.custom-fab {
+  --background: linear-gradient(135deg, #2BA67D, #1E8461);
+  --box-shadow: 0 4px 15px rgba(43, 166, 125, 0.4);
+  width: 60px;
+  height: 60px;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+  .page-title {
+    font-size: 20px;
+  }
+  
+  .med-name {
+    font-size: 16px;
+  }
+  
+  .stat-value {
+    font-size: 20px;
+  }
+  
+  .stat-icon {
+    font-size: 26px;
+  }
+}

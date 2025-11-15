@@ -1,0 +1,206 @@
+/* Toolbar personalizado */
+.custom-toolbar {
+  --background: linear-gradient(135deg, #2BA67D, #1E8461);
+}
+
+.toolbar-info {
+  display: flex;
+  gap: 12px;
+  font-size: 14px;
+  padding-right: 15px;
+}
+
+/* Encabezado de página */
+.page-header {
+  margin-bottom: 20px;
+}
+
+.page-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin: 0;
+  color: #333;
+}
+
+/* Period Card */
+.period-card {
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  border-radius: 16px;
+  margin-bottom: 20px;
+}
+
+.custom-segment {
+  --background: #f3f4f6;
+}
+
+ion-segment-button {
+  --indicator-color: #2BA67D;
+  --color-checked: white;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* Compliance Card */
+.compliance-card {
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  border-radius: 16px;
+  margin-bottom: 20px;
+}
+
+.section-title {
+  font-size: 20px;
+  font-weight: bold;
+  color: #333;
+}
+
+.compliance-display {
+  text-align: center;
+  padding: 20px 0;
+}
+
+.compliance-circle {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #2BA67D, #1E8461);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 15px;
+  box-shadow: 0 8px 20px rgba(43, 166, 125, 0.3);
+  position: relative;
+}
+
+.compliance-circle::after {
+  content: '';
+  position: absolute;
+  width: 130px;
+  height: 130px;
+  background: white;
+  border-radius: 50%;
+  z-index: 0;
+}
+
+.percentage-value {
+  font-size: 48px;
+  font-weight: bold;
+  color: #2BA67D;
+  z-index: 1;
+  position: relative;
+}
+
+.compliance-label {
+  font-size: 16px;
+  color: #6b7280;
+  margin: 0 0 15px 0;
+  font-weight: 600;
+}
+
+.custom-progress-large {
+  --progress-background: linear-gradient(90deg, #2BA67D, #22c55e);
+  --background: #e5e7eb;
+  height: 12px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.compliance-text {
+  text-align: center;
+  color: #374151;
+  font-size: 14px;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Stats Grid */
+.stats-grid {
+  padding: 0;
+  margin-bottom: 20px;
+}
+
+.stat-card {
+  background: white;
+  border-radius: 16px;
+  padding: 20px 15px;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.stat-card.success {
+  background: linear-gradient(135deg, #d1fae5, #a7f3d0);
+}
+
+.stat-card.pending {
+  background: linear-gradient(135deg, #fed7aa, #fef3c7);
+}
+
+.stat-card.streak {
+  background: linear-gradient(135deg, #fecaca, #fecdd3);
+}
+
+.stat-icon {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.stat-value {
+  font-size: 32px;
+  font-weight: bold;
+  color: #1f2937;
+  margin-bottom: 5px;
+}
+
+.stat-label {
+  font-size: 13px;
+  color: #6b7280;
+  margin: 0;
+  font-weight: 600;
+}
+
+/* Chart Container */
+.section-card {
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  border-radius: 16px;
+  margin-bottom: 20px;
+}
+
+.chart-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  height: 220px;
+  padding: 20px 5px;
+  gap: 5px;
+}
+
+.chart-bar {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.bar-wrapper {
+  width: 100%;
+  max-width: 35px;
+  height: 150px;
+  background: #e5e7eb;
+  border-radius: 10px;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+  position: relative;
+}
+
+.bar-fill {
+  width: 100%;
+  border-radius: 10px 10px 0 0;
+  transition: height 0.5s ease;
+  display: flex;
+  align-items: flex-start;
+  justify

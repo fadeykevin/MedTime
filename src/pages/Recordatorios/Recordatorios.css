@@ -1,0 +1,288 @@
+/* Toolbar personalizado */
+.custom-toolbar {
+  --background: linear-gradient(135deg, #2BA67D, #1E8461);
+}
+
+.toolbar-info {
+  display: flex;
+  gap: 12px;
+  font-size: 14px;
+  padding-right: 15px;
+}
+
+/* Encabezado de página */
+.page-header {
+  margin-bottom: 20px;
+}
+
+.page-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin: 0;
+  color: #333;
+}
+
+/* Banner de Resumen */
+.summary-banner {
+  background: linear-gradient(135deg, #2BA67D, #1E8461);
+  color: white;
+  box-shadow: 0 4px 15px rgba(43, 166, 125, 0.3);
+  margin-bottom: 20px;
+  border-radius: 20px;
+}
+
+.summary-content {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 10px 0;
+}
+
+.summary-icon-big {
+  font-size: 60px;
+  animation: ring 2s ease-in-out infinite;
+}
+
+@keyframes ring {
+  0%, 100% { transform: rotate(0deg); }
+  10%, 30% { transform: rotate(-10deg); }
+  20%, 40% { transform: rotate(10deg); }
+}
+
+.summary-text {
+  flex: 1;
+}
+
+.summary-title {
+  margin: 0 0 5px 0;
+  font-size: 28px;
+  font-weight: bold;
+  color: white;
+}
+
+.summary-subtitle {
+  margin: 0;
+  font-size: 14px;
+  opacity: 0.9;
+  color: white;
+}
+
+/* Section Card */
+.section-card {
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  border-radius: 16px;
+  margin-bottom: 18px;
+}
+
+.section-title {
+  font-size: 20px;
+  font-weight: bold;
+  color: #333;
+}
+
+/* Lista de Alarmas */
+.alarms-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.alarm-card {
+  background: white;
+  border: 2px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 18px;
+  transition: all 0.3s ease;
+}
+
+.alarm-card:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.alarm-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.alarm-info {
+  flex: 1;
+}
+
+.alarm-time {
+  font-size: 32px;
+  font-weight: bold;
+  color: #1f2937;
+  margin-bottom: 5px;
+  line-height: 1;
+}
+
+.alarm-meds {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 4px;
+}
+
+.alarm-type {
+  font-size: 12px;
+  color: #2BA67D;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Toggle Switch Custom */
+.alarm-toggle {
+  width: 54px;
+  height: 30px;
+  background: #d1d5db;
+  border-radius: 15px;
+  position: relative;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.alarm-toggle.on {
+  background: #2BA67D;
+}
+
+.toggle-circle {
+  width: 24px;
+  height: 24px;
+  background: white;
+  border-radius: 50%;
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  transition: left 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.alarm-toggle.on .toggle-circle {
+  left: 27px;
+}
+
+/* Detalle de la Alarma */
+.alarm-detail {
+  background: #f9fafb;
+  padding: 12px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.detail-icon {
+  font-size: 20px;
+  min-width: 24px;
+}
+
+.detail-text {
+  font-size: 14px;
+  color: #374151;
+  line-height: 1.5;
+}
+
+/* Settings List */
+.settings-list {
+  padding: 0;
+}
+
+.setting-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.setting-item:last-child {
+  border-bottom: none;
+}
+
+.setting-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex: 1;
+}
+
+.setting-icon {
+  font-size: 24px;
+  color: #2BA67D;
+  min-width: 24px;
+}
+
+.setting-text {
+  flex: 1;
+}
+
+.setting-title {
+  margin: 0 0 4px 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.setting-description {
+  margin: 0;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.custom-toggle {
+  --background: #d1d5db;
+  --background-checked: #2BA67D;
+  --handle-background: white;
+}
+
+/* Tip Card */
+.tip-card {
+  background: linear-gradient(135deg, #fef3c7, #fef9e7);
+  border-left: 4px solid #f59e0b;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  margin-bottom: 20px;
+  border-radius: 16px;
+}
+
+.tip-title {
+  margin: 0 0 10px 0;
+  color: #92400e;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.tip-text {
+  margin: 0;
+  color: #78350f;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Botón Flotante */
+.custom-fab {
+  --background: linear-gradient(135deg, #2BA67D, #1E8461);
+  --box-shadow: 0 4px 15px rgba(43, 166, 125, 0.4);
+  width: 60px;
+  height: 60px;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+  .page-title {
+    font-size: 20px;
+  }
+  
+  .summary-title {
+    font-size: 24px;
+  }
+  
+  .summary-icon-big {
+    font-size: 50px;
+  }
+  
+  .alarm-time {
+    font-size: 28px;
+  }
+}
